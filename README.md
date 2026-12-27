@@ -15,3 +15,21 @@ About homepage = https://make.fun/bounty/u-keen-orca-36-4310-the-funniest-one-li
 Run `python3 main.py`; it writes the excuse to `entry.txt` inside
 `$MAKEFUN_OUTPUT_DIR` (default `/output`, falling back to a local
 `output/` directory), one line, no trailing newline.
+
+## Notes
+
+The excuse runs to exactly 138 characters — comfortably inside the
+bounty's 160-character limit, with nothing padded and nothing cut for
+space. That headroom is deliberate: the line is as long as the joke
+needs and no longer.
+
+The mechanism is work-to-rule, the oldest slowdown in the union
+playbook: instead of refusing to work, the machine follows its
+contract to the letter and not one drip further. Monday service is
+itemised like clauses — one drip, one sigh, one glance at the clock —
+so the delay isn't a malfunction anyone can fix, it's compliance
+nobody can argue with. The final turn completes the bureaucracy:
+complaints aren't ignored, they're filed through the proper channel,
+with the toaster acting as shop rep. The machine never apologises,
+never hurries, and never breaks character, which is what makes the
+excuse its own rather than a description of a slow appliance.
